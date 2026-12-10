@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Pertemuan terakhir Hitlab: To-Do List yang data tersimpan di Postgres lewat Express API." />
+  <title>Daftar Tugas</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="kartu">
+    <header class="kepala">
+      <div>
+        <h1>Daftar Tugas</h1>
+        <p id="status" class="status">Menyambung ke API...</p>
+      </div>
+      <button id="tombol-muat" type="button" class="tombol-muat">Muat ulang</button>
+    </header>
+
+    <form id="form-tugas">
+      <label class="sr-only" for="input-tugas">Tulis tugas baru</label>
+      <input id="input-tugas" type="text" placeholder="Tulis tugas baru..." autocomplete="off" />
+      <button id="tombol-tambah" type="submit">Tambah</button>
+    </form>
+
+    <ul id="daftar-tugas"></ul>
+  </main>
+
+  <footer>
+    <small>Data tersimpan di Postgres (Supabase) lewat Express API: tetap ada setelah refresh, bahkan setelah browser ditutup.</small>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

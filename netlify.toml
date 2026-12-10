@@ -1,0 +1,4 @@
+# Situs statis murni: tidak ada langkah build, seluruh berkas
+# diterbitkan apa adanya dari akar repo.
+[build]
+  publish = "."
