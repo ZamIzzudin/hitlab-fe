@@ -10,4 +10,4 @@
 //  Wajib https saat dipakai dari Netlify.
 // ============================================================
 
-const API_URL = "hitlab-api.vercel.app/api";
+const API_URL = "https://hitlab-api.vercel.app/api";
